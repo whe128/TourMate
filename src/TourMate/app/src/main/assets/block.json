@@ -1,0 +1,22 @@
+[
+  {
+    "userId": 101,
+    "blockUserId": 1
+  },
+  {
+    "userId": 102,
+    "blockUserId": 1
+  },
+  {
+    "userId": 103,
+    "blockUserId": 1
+  },
+  {
+    "userId": 103,
+    "blockUserId": 2
+  },
+  {
+    "userId": 103,
+    "blockUserId": 3
+  }
+]

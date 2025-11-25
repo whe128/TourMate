@@ -1,0 +1,62 @@
+[
+  {
+    "uid": 1,
+    "name": "Liam Zhang",
+    "password": "password9619",
+    "avatarUrl": "https://firebasestorage.googleapis.com/v0/b/gp-24-s2-g11.appspot.com/o/user_profile_1.jpg?alt=media&token=f3facaed-0697-42b4-b0e0-53ce7a214537"
+  },
+  {
+    "uid": 2,
+    "name": "Alice Clark",
+    "password": "password2972",
+    "avatarUrl": "https://firebasestorage.googleapis.com/v0/b/gp-24-s2-g11.appspot.com/o/user_profile_1.jpg?alt=media&token=f3facaed-0697-42b4-b0e0-53ce7a214537"
+  },
+  {
+    "uid": 3,
+    "name": "Tina Zhang",
+    "password": "password6958",
+    "avatarUrl": "https://firebasestorage.googleapis.com/v0/b/gp-24-s2-g11.appspot.com/o/user_profile_1.jpg?alt=media&token=f3facaed-0697-42b4-b0e0-53ce7a214537"
+  },
+  {
+    "uid": 4,
+    "name": "Mia Zhang",
+    "password": "password6176",
+    "avatarUrl": "https://firebasestorage.googleapis.com/v0/b/gp-24-s2-g11.appspot.com/o/user_profile_1.jpg?alt=media&token=f3facaed-0697-42b4-b0e0-53ce7a214537"
+  },
+  {
+    "uid": 5,
+    "name": "Ian Davis",
+    "password": "password9749",
+    "avatarUrl": "https://firebasestorage.googleapis.com/v0/b/gp-24-s2-g11.appspot.com/o/user_profile_1.jpg?alt=media&token=f3facaed-0697-42b4-b0e0-53ce7a214537"
+  },
+  {
+    "uid": 6,
+    "name": "Peter O'Connor",
+    "password": "password1093",
+    "avatarUrl": "https://firebasestorage.googleapis.com/v0/b/gp-24-s2-g11.appspot.com/o/user_profile_1.jpg?alt=media&token=f3facaed-0697-42b4-b0e0-53ce7a214537"
+  },
+  {
+    "uid": 7,
+    "name": "Tina Taylor",
+    "password": "password7889",
+    "avatarUrl": "https://firebasestorage.googleapis.com/v0/b/gp-24-s2-g11.appspot.com/o/user_profile_1.jpg?alt=media&token=f3facaed-0697-42b4-b0e0-53ce7a214537"
+  },
+  {
+    "uid": 8,
+    "name": "Sam Davis",
+    "password": "password4123",
+    "avatarUrl": "https://firebasestorage.googleapis.com/v0/b/gp-24-s2-g11.appspot.com/o/user_profile_1.jpg?alt=media&token=f3facaed-0697-42b4-b0e0-53ce7a214537"
+  },
+  {
+    "uid": 9,
+    "name": "Xander Zhang",
+    "password": "password1803",
+    "avatarUrl": "https://firebasestorage.googleapis.com/v0/b/gp-24-s2-g11.appspot.com/o/user_profile_1.jpg?alt=media&token=f3facaed-0697-42b4-b0e0-53ce7a214537"
+  },
+  {
+    "uid": 10,
+    "name": "Xander Evans",
+    "password": "password6452",
+    "avatarUrl": "https://firebasestorage.googleapis.com/v0/b/gp-24-s2-g11.appspot.com/o/user_profile_1.jpg?alt=media&token=f3facaed-0697-42b4-b0e0-53ce7a214537"
+  }
+]

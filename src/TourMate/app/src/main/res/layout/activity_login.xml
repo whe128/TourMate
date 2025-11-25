@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LoginActivity">
+
+    <EditText
+        android:id="@+id/login_text_username"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginBottom="35dp"
+        android:autofillHints="@string/username"
+        android:ems="10"
+        android:hint="@string/username"
+        android:inputType="text"
+        android:textColorHint="#686868"
+        app:layout_constraintBottom_toTopOf="@+id/login_text_password"
+        app:layout_constraintEnd_toEndOf="@+id/login_text_password"
+        app:layout_constraintStart_toStartOf="@+id/login_text_password" />
+
+    <Button
+        android:id="@+id/login_btn_login"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="35dp"
+        android:text="@string/login"
+        android:backgroundTint="@color/pink"
+        android:textColor="@color/light_yellow"
+        app:cornerRadius="10dp"
+        app:layout_constraintEnd_toEndOf="@+id/login_text_password"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/login_text_password"
+        app:layout_constraintTop_toBottomOf="@+id/login_text_password"
+        app:strokeColor="#000000" />
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/login_text_password"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:autofillHints="@string/password"
+        android:hint="@string/password"
+        android:inputType="text|textPassword"
+        android:textColorHint="#686868"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
